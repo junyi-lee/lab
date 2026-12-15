@@ -1,9 +1,42 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
 "PhysRev":
   url: https://journals.aps.org/
 
-"Vision":
-  color: "#009f36"
+"Phys. Rev. Lett.":
+  url: https://journals.aps.org/prl/
+  color: "#005c9f" # APS logo blue
+
+"Phys. Rev. A":
+  url: https://journals.aps.org/pra/
+  color: "#00838f" # dark cyan
+
+"Phys. Rev. B":
+  url: https://journals.aps.org/prb/
+  color: "#4527a0" # deep purple
+
+"Phys. Rev. C":
+  url: https://journals.aps.org/prc/
+  color: "#6a1b9a" # purple
+
+"Phys. Rev. D":
+  url: https://journals.aps.org/prd/
+  color: "#c62828" # dark red
+
+"Phys. Rev. E":
+  url: https://journals.aps.org/pre/
+  color: "#558b2f" # olive green
+
+"Phys. Rev. X":
+  url: https://journals.aps.org/prx/
+  color: "#00695c" # dark teal
+
+"Phys. Rev. Res.":
+  url: https://journals.aps.org/prresearch/
+  color: "#3949ab" # indigo
+
+"AVS Quantum Sci.":
+  url: https://pubs.aip.org/avs/aqs
+  color: "#6a1b9a" # purple
+
+"Phys. Scr.":
+  url: https://iopscience.iop.org/journal/1402-4896
+  color: "#558b2f" # olive green

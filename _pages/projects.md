@@ -1,13 +1,16 @@
 ---
 layout: page
-title: projects
-permalink: /projects/
-description: A growing collection of your cool projects.
+title: Research
+permalink: /research/
+display_description: false
+description: List of current research projects.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 1
+display_categories: [""]
 horizontal: false
 ---
+
+We are just getting started so be sure to check back here for more updates!
 
 <!-- pages/projects.md -->
 <div class="projects">
