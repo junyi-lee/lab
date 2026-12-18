@@ -44,10 +44,10 @@ I am broadly interested in using warm atomic ensembles for fundamental physics r
 
 ## Education
 
-| Year | Degree         | Institution                        |
-| ---- | -------------- | ---------------------------------- |
-| 20109 | Ph.D., Physics| Princeton University               |
-| 2012 | B.A., Physics  | University of Chicago              |
+| Year  | Degree         | Institution           |
+| ----- | -------------- | --------------------- |
+| 20109 | Ph.D., Physics | Princeton University  |
+| 2012  | B.A., Physics  | University of Chicago |
 
 _Ph.D. Thesis: ["New Constraints on the Axion's Coupling to Nucleons from a Spin Mass Interaction Limiting Experiment (SMILE)"](https://www.proquest.com/docview/2296357120?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses)_
 
@@ -55,15 +55,15 @@ _Ph.D. Thesis: ["New Constraints on the Axion's Coupling to Nucleons from a Spin
 
 ## Experience
 
-| Date               | Position                    | Institution                                                        |
-| ------------------ | --------------------------- | ------------------------------------------------------------------ |
-| Aug 2026 – present | Assistant Professor         | Old Dominion University, Norfolk, VA                               |
-| Apr 2026 – Jul 2026| Senior Scientist II         | Quantum Innovation Centre (A*STAR), Singapore                      |
-| Sep 2025 – Mar 2026| Senior Scientist I          | Quantum Innovation Centre (A*STAR), Singapore                      |
-| Apr 2022 – Aug 2024| Senior Scientist I          | Institute of Material Research and Engineering (A*STAR), Singapore |
-| Nov 2019 - Mar 2022| Scientist                   | Institute of Material Research and Engineering (A*STAR), Singapore |
-| Sep 2013 - Jun 2019| Graduate Research Assistant | Princeton University, NJ                                           |
-| Jul 2012 - Jul 2013| Research Engineer           | Data Storage Institute (A*STAR), Singapore                         |
+| Date                | Position                    | Institution                                                         |
+| ------------------- | --------------------------- | ------------------------------------------------------------------- |
+| Aug 2026 – present  | Assistant Professor         | Old Dominion University, Norfolk, VA                                |
+| Apr 2026 – Jul 2026 | Senior Scientist II         | Quantum Innovation Centre (A\*STAR), Singapore                      |
+| Sep 2025 – Mar 2026 | Senior Scientist I          | Quantum Innovation Centre (A\*STAR), Singapore                      |
+| Apr 2022 – Aug 2024 | Senior Scientist I          | Institute of Material Research and Engineering (A\*STAR), Singapore |
+| Nov 2019 - Mar 2022 | Scientist                   | Institute of Material Research and Engineering (A\*STAR), Singapore |
+| Sep 2013 - Jun 2019 | Graduate Research Assistant | Princeton University, NJ                                            |
+| Jul 2012 - Jul 2013 | Research Engineer           | Data Storage Institute (A\*STAR), Singapore                         |
 
 ---
 

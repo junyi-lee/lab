@@ -52,7 +52,6 @@ nav_order: 2
   </div>
 </div>
 
-
 <!-- ## Principal Investigator
 
 <div class="row mb-4 align-items-center">
